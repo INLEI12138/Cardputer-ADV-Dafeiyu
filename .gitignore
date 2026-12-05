@@ -1,0 +1,4 @@
+.pio/
+shots/
+*.ppm
+sim
