@@ -1,4 +1,4 @@
-# 养大肥鱼 · M5Stack Cardputer ADV 电子宠物
+# 大肥鱼电子宠物 · M5Stack Cardputer ADV
 
 仓库地址：https://github.com/INLEI12138/Cardputer-ADV-Dafeiyu
 
